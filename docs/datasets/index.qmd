@@ -4,7 +4,7 @@ title: Datasets
 
 # Datasets
 
-138 datasets across 4 collections, loaded as polars DataFrames.
+141 datasets across 4 collections, loaded as polars DataFrames.
 
 ## ADaM (pharmaverse)
 
@@ -46,7 +46,7 @@ title: Datasets
 
 ## SDTM (pharmaverse)
 
-64 datasets from [pharmaversesdtm](https://github.com/pharmaverse/pharmaversesdtm).
+67 datasets from [pharmaversesdtm](https://github.com/pharmaverse/pharmaversesdtm).
 
 | Dataset | Label | Rows | Columns |
 |:--|:--|--:|--:|
@@ -67,6 +67,7 @@ title: Datasets
 | [ex_ophtha](pharmaversesdtm/ex_ophtha.html) | Exposure for Ophthalmology | 591 | 19 |
 | [ex_vaccine](pharmaversesdtm/ex_vaccine.html) | Exposures for Vaccine | 4 | 19 |
 | [face_vaccine](pharmaversesdtm/face_vaccine.html) | Findings About Clinical Events for Vaccine | 307 | 30 |
+| [ft_neuro](pharmaversesdtm/ft_neuro.html) | Functional Tests Dataset-neuro | 1,020 | 18 |
 | [is_ada](pharmaversesdtm/is_ada.html) | Immunogenicity Specimen Assessments for ADA | 691 | 27 |
 | [is_vaccine](pharmaversesdtm/is_vaccine.html) | Immunogenicity Specimen Assessments for Vaccine | 16 | 24 |
 | [lb](pharmaversesdtm/lb.html) | Laboratory Measurements | 59,580 | 23 |
@@ -82,12 +83,14 @@ title: Datasets
 | [pp](pharmaversesdtm/pp.html) | Pharmacokinetic Parameters | 2,688 | 14 |
 | [qs_metabolic](pharmaversesdtm/qs_metabolic.html) | Questionnaire Dataset-metabolic | 966 | 18 |
 | [qs_ophtha](pharmaversesdtm/qs_ophtha.html) | Questionnaire for Ophthalmology | 348 | 20 |
+| [rs_neuro](pharmaversesdtm/rs_neuro.html) | Disease Response and Clinical Classification Dataset-neuro | 199 | 18 |
 | [rs_onco](pharmaversesdtm/rs_onco.html) | Disease Response for Oncology | 5,808 | 19 |
 | [rs_onco_ca125](pharmaversesdtm/rs_onco_ca125.html) | Disease Response (GCIG) | 66 | 13 |
 | [rs_onco_imwg](pharmaversesdtm/rs_onco_imwg.html) | Disease Response (IMWG) | 65 | 17 |
 | [rs_onco_irecist](pharmaversesdtm/rs_onco_irecist.html) | Disease Response (iRECIST) for Oncology | 376 | 19 |
 | [rs_onco_lymphoma](pharmaversesdtm/rs_onco_lymphoma.html) | Disease Response (Lymphoma Lugano 2014) | 68 | 17 |
 | [rs_onco_pcwg3](pharmaversesdtm/rs_onco_pcwg3.html) | Disease Response (PCWG3) for Oncology | 90 | 14 |
+| [rs_onco_pcwg4](pharmaversesdtm/rs_onco_pcwg4.html) | Disease Response (PCWG4) for Oncology | 120 | 15 |
 | [rs_onco_recist](pharmaversesdtm/rs_onco_recist.html) | Disease Response (RECIST 1.1) for Oncology | 66 | 14 |
 | [sc_ophtha](pharmaversesdtm/sc_ophtha.html) | Subject Characteristic for Ophthalmology | 254 | 12 |
 | [sdg_db](pharmaversesdtm/sdg_db.html) | SDG | 16 | 5 |
