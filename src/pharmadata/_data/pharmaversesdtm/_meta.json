@@ -7706,5 +7706,341 @@
   "parquet_hash": "541b4bfa96e188fc6eef6fa357fabeda36bf6a774425c34b885a7d2f9d75b094",
   "parquet_size_bytes": 9418,
   "hash_alg": "sha256"
+ },
+ "ft_neuro": {
+  "label": "Functional Tests Dataset-neuro",
+  "structure": null,
+  "n_rows": 1020,
+  "columns": {
+   "STUDYID": {
+    "label": "Study Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "DOMAIN": {
+    "label": "Domain Abbreviation",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "USUBJID": {
+    "label": "Unique Subject Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTSEQ": {
+    "label": "Sequence Number",
+    "type": "Int32",
+    "mandatory": null,
+    "role": null
+   },
+   "FTTESTCD": {
+    "label": "Short Name of Test",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTTEST": {
+    "label": "Name of Test",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTCAT": {
+    "label": "Category",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTORRES": {
+    "label": "Result or Finding in Original Units",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTSTRESC": {
+    "label": "Character Result/Finding in Std Format",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTSTRESN": {
+    "label": "Numeric Result/Finding in Standard Units",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "FTSTAT": {
+    "label": "Completion Status",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTREASND": {
+    "label": "Reason Not Done",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTLOBXFL": {
+    "label": "Last Observation Before Exposure Flag",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "VISITNUM": {
+    "label": "Visit Number",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "VISIT": {
+    "label": "Visit Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "VISITDY": {
+    "label": "Planned Study Day of Visit",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "FTDTC": {
+    "label": "Date/Time of Test",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "FTDY": {
+    "label": "Study Day of Test",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   }
+  },
+  "parquet_hash": "c187a1d5f168bdae8d8a9b02e408aa42c4afce3d892a5fa9d3c0931d5906e687",
+  "parquet_size_bytes": 9611,
+  "hash_alg": "sha256"
+ },
+ "rs_neuro": {
+  "label": "Disease Response and Clinical Classification Dataset-neuro",
+  "structure": null,
+  "n_rows": 199,
+  "columns": {
+   "STUDYID": {
+    "label": "Study Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "DOMAIN": {
+    "label": "Domain Abbreviation",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "USUBJID": {
+    "label": "Unique Subject Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSEQ": {
+    "label": "Sequence Number",
+    "type": "Int32",
+    "mandatory": null,
+    "role": null
+   },
+   "RSTESTCD": {
+    "label": "Assessment Short Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSTEST": {
+    "label": "Assessment Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSCAT": {
+    "label": "Category for Assessment",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSORRES": {
+    "label": "Result or Finding in Original Units",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSTRESC": {
+    "label": "Character Result/Finding in Std Format",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSTRESN": {
+    "label": "Numeric Result/Finding in Standard Units",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSTAT": {
+    "label": "Completion Status",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSREASND": {
+    "label": "Reason Not Done",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSLOBXFL": {
+    "label": "Last Observation Before Exposure Flag",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "VISITNUM": {
+    "label": "Visit Number",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "VISIT": {
+    "label": "Visit Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "VISITDY": {
+    "label": "Planned Study Day of Visit",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "RSDTC": {
+    "label": "Date/Time of Assessment",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSDY": {
+    "label": "Study Day of Assessment",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   }
+  },
+  "parquet_hash": "13e65fec361791d16ceb363ab9e652082d7c49d64769214333e7db23ee119bd7",
+  "parquet_size_bytes": 8588,
+  "hash_alg": "sha256"
+ },
+ "rs_onco_pcwg4": {
+  "label": "Disease Response (PCWG4) for Oncology",
+  "structure": null,
+  "n_rows": 120,
+  "columns": {
+   "STUDYID": {
+    "label": "Study Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "DOMAIN": {
+    "label": "Domain Abbreviation",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "USUBJID": {
+    "label": "Unique Subject Identifier",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSEQ": {
+    "label": "Sequence Number",
+    "type": "Int32",
+    "mandatory": null,
+    "role": null
+   },
+   "RSTESTCD": {
+    "label": "Response Assessment Short Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSTEST": {
+    "label": "Response Assessment Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSCAT": {
+    "label": "Category for Response Assessment",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSCAT": {
+    "label": "Subcategory",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSORRES": {
+    "label": "Response Assessment Original Result",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSSTRESC": {
+    "label": "Response Assessment Result in Std Format",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSEVAL": {
+    "label": "Evaluator",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "VISITNUM": {
+    "label": "Visit Number",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   },
+   "VISIT": {
+    "label": "Visit Name",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSDTC": {
+    "label": "Date/Time of Response Assessment",
+    "type": "String",
+    "mandatory": null,
+    "role": null
+   },
+   "RSDY": {
+    "label": "Study Day of Response Assessment",
+    "type": "Float64",
+    "mandatory": null,
+    "role": null
+   }
+  },
+  "parquet_hash": "efdd7be2a86df5871c000a4112a7501d35d82f6a457cdbfa94e9b9e14b4aec5e",
+  "parquet_size_bytes": 6800,
+  "hash_alg": "sha256"
  }
 }

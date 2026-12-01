@@ -72,6 +72,10 @@
    "sha256": "1daf576fed8392ac0674189ecac99bc49494875d2d55bc4a779c23d205164954",
    "size_bytes": 3832
   },
+  "ft_neuro": {
+   "sha256": "12b853db3de22f4ab88218eeb44129ad3db2d9a3b1a8bc3fea2fcec3ccb59224",
+   "size_bytes": 3076
+  },
   "is_ada": {
    "sha256": "a47d94ea0b1b6edde8810103c39c174facb18e4126bd706336c284761b7016ed",
    "size_bytes": 6182
@@ -132,6 +136,10 @@
    "sha256": "e22e9c192b861fae8a515f78bdbac0923ed4ebfbbc2fec5fb7b529879db0d8f9",
    "size_bytes": 3446
   },
+  "rs_neuro": {
+   "sha256": "4305df859539236d711e0f9882bf01bcfdd09c5946577391ad8575b4f5c46044",
+   "size_bytes": 2076
+  },
   "rs_onco": {
    "sha256": "6409c82f382af451bfb0d2be22c7a5cf19c15595c609224396d4749f78cd4067",
    "size_bytes": 9537
@@ -155,6 +163,10 @@
   "rs_onco_pcwg3": {
    "sha256": "74117d5b193c2752c580ad010828969b13a56662ca2af08eb38bc543c03910c8",
    "size_bytes": 1377
+  },
+  "rs_onco_pcwg4": {
+   "sha256": "4d97091e3ec07ebdcabd8f0dfad9189b227caf463061061174f786d46f7e17b4",
+   "size_bytes": 1495
   },
   "rs_onco_recist": {
    "sha256": "008fdd0db0081a2a4b72934696aa92a2e88b8c68cc55067a4e72bc5859c1b777",
