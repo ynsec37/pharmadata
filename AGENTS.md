@@ -100,6 +100,8 @@ data-raw/05_build_dataset_qmd.py -> docs/datasets/*.qmd (make pages, last in dat
 - Never hand-edit a file carrying `do not edit`: `docs/reference/**`,
   `src/pharmadata/_data/**`, and the `.pyi` stubs. Change the source, then regenerate.
 - `docs/changelog.md` is the release record, hand-written; there is no root `CHANGELOG.md`.
+- The weekly `Refresh data` workflow handles a changed dataset end to end: it bumps the
+  patch version in the PR, waits for CI, squash-merges, tags `v<version>` and publishes.
 - The site is built by great-docs (`great-docs.yml`). It auto-generates the navigation,
   the API reference from docstrings, and renders `.qmd` pages internally.
 - Two lockfiles, both committed: `uv.lock` for Python, `renv.lock` for the R library.
