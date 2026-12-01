@@ -581,6 +581,33 @@ Variables:
 - `FASTRESU` (String): Standard Units
 """
 face_vaccine_meta: Final[DatasetMeta]
+ft_neuro: Final[DataFrame]
+"""Functional Tests Dataset-neuro
+
+1020 rows x 18 columns.
+
+Variables:
+
+- `STUDYID` (String): Study Identifier
+- `DOMAIN` (String): Domain Abbreviation
+- `USUBJID` (String): Unique Subject Identifier
+- `FTSEQ` (Int32): Sequence Number
+- `FTTESTCD` (String): Short Name of Test
+- `FTTEST` (String): Name of Test
+- `FTCAT` (String): Category
+- `FTORRES` (String): Result or Finding in Original Units
+- `FTSTRESC` (String): Character Result/Finding in Std Format
+- `FTSTRESN` (Float64): Numeric Result/Finding in Standard Units
+- `FTSTAT` (String): Completion Status
+- `FTREASND` (String): Reason Not Done
+- `FTLOBXFL` (String): Last Observation Before Exposure Flag
+- `VISITNUM` (Float64): Visit Number
+- `VISIT` (String): Visit Name
+- `VISITDY` (Float64): Planned Study Day of Visit
+- `FTDTC` (String): Date/Time of Test
+- `FTDY` (Float64): Study Day of Test
+"""
+ft_neuro_meta: Final[DatasetMeta]
 is_ada: Final[DataFrame]
 """Immunogenicity Specimen Assessments for ADA
 
@@ -1046,6 +1073,33 @@ Variables:
 - `QSDY` (Float64): Study Day of Finding
 """
 qs_ophtha_meta: Final[DatasetMeta]
+rs_neuro: Final[DataFrame]
+"""Disease Response and Clinical Classification Dataset-neuro
+
+199 rows x 18 columns.
+
+Variables:
+
+- `STUDYID` (String): Study Identifier
+- `DOMAIN` (String): Domain Abbreviation
+- `USUBJID` (String): Unique Subject Identifier
+- `RSSEQ` (Int32): Sequence Number
+- `RSTESTCD` (String): Assessment Short Name
+- `RSTEST` (String): Assessment Name
+- `RSCAT` (String): Category for Assessment
+- `RSORRES` (String): Result or Finding in Original Units
+- `RSSTRESC` (String): Character Result/Finding in Std Format
+- `RSSTRESN` (Float64): Numeric Result/Finding in Standard Units
+- `RSSTAT` (String): Completion Status
+- `RSREASND` (String): Reason Not Done
+- `RSLOBXFL` (String): Last Observation Before Exposure Flag
+- `VISITNUM` (Float64): Visit Number
+- `VISIT` (String): Visit Name
+- `VISITDY` (Float64): Planned Study Day of Visit
+- `RSDTC` (String): Date/Time of Assessment
+- `RSDY` (Float64): Study Day of Assessment
+"""
+rs_neuro_meta: Final[DatasetMeta]
 rs_onco: Final[DataFrame]
 """Disease Response for Oncology
 
@@ -1199,6 +1253,30 @@ Variables:
 - `RSDY` (Float64): Study Day of Response Assessment
 """
 rs_onco_pcwg3_meta: Final[DatasetMeta]
+rs_onco_pcwg4: Final[DataFrame]
+"""Disease Response (PCWG4) for Oncology
+
+120 rows x 15 columns.
+
+Variables:
+
+- `STUDYID` (String): Study Identifier
+- `DOMAIN` (String): Domain Abbreviation
+- `USUBJID` (String): Unique Subject Identifier
+- `RSSEQ` (Int32): Sequence Number
+- `RSTESTCD` (String): Response Assessment Short Name
+- `RSTEST` (String): Response Assessment Name
+- `RSCAT` (String): Category for Response Assessment
+- `RSSCAT` (String): Subcategory
+- `RSORRES` (String): Response Assessment Original Result
+- `RSSTRESC` (String): Response Assessment Result in Std Format
+- `RSEVAL` (String): Evaluator
+- `VISITNUM` (Float64): Visit Number
+- `VISIT` (String): Visit Name
+- `RSDTC` (String): Date/Time of Response Assessment
+- `RSDY` (Float64): Study Day of Response Assessment
+"""
+rs_onco_pcwg4_meta: Final[DatasetMeta]
 rs_onco_recist: Final[DataFrame]
 """Disease Response (RECIST 1.1) for Oncology
 
